@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products · Product Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="stats.html">Stats</a>
+</nav>
+
+<main>
+    <h1>Products</h1>
+    <p id="product-count-label">Loading…</p>
+
+    <button id="toggle-form-btn">+ Add Product</button>
+
+    <div id="add-form-wrapper" style="display:none; margin-top: 16px;">
+        <h2>New Product</h2>
+        <div>
+            <label>Name<br/>
+                <input type="text" id="prod-name" placeholder="e.g. Widget Pro" />
+            </label>
+        </div>
+        <div>
+            <label>Price (PLN)<br/>
+                <input type="number" id="prod-price" placeholder="e.g. 99.99" step="0.01" min="0" />
+            </label>
+        </div>
+        <div>
+            <label>Category<br/>
+                <input type="text" id="prod-category" placeholder="e.g. Electronics" />
+            </label>
+        </div>
+        <button id="cancel-form-btn">Cancel</button>
+        <button id="submit-product-btn">Add Product</button>
+        <p id="form-message"></p>
+    </div>
+
+    <p><button id="refresh-btn">↻ Refresh</button></p>
+
+    <div id="loading"><p>Fetching products…</p></div>
+
+    <div id="error-state" style="display:none;">
+        <p id="error-msg">Could not load products.</p>
+    </div>
+
+    <div id="products-grid" style="display:none;"></div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>

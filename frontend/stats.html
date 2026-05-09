@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stats · Product Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="stats.html" class="active">Stats</a>
+</nav>
+
+<main>
+  <h1>Statistics</h1>
+
+  <p><button id="refresh-stats-btn">↻ Refresh</button></p>
+
+  <div id="stats-loading"><p>Fetching stats…</p></div>
+
+  <div id="stats-error" style="display:none;">
+    <p id="stats-error-msg">Could not load statistics.</p>
+  </div>
+
+  <div id="stats-content" style="display:none;">
+    <div class="cards">
+      <div class="card">
+        <h3>Total Products</h3>
+        <p id="stat-total">—</p>
+      </div>
+      <div class="card">
+        <h3>Instance ID</h3>
+        <p id="stat-instance">—</p>
+      </div>
+      <div class="card">
+        <h3>Uptime</h3>
+        <p id="stat-uptime">—</p>
+      </div>
+      <div class="card">
+        <h3>Cache Status</h3>
+        <p id="stat-cache">—</p>
+      </div>
+    </div>
+
+    <h2>Request Metadata</h2>
+    <table>
+      <tbody id="meta-tbody"></tbody>
+    </table>
+  </div>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/stats.js"></script>
+</body>
+</html>

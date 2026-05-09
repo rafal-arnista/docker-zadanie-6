@@ -1,0 +1,13 @@
+body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; }
+nav { display: flex; gap: 16px; margin-bottom: 40px; }
+nav a { text-decoration: none; color: #333; }
+nav a.active { font-weight: bold; }
+h1 { margin-bottom: 8px; }
+p { color: #555; }
+.cards { display: flex; gap: 16px; margin-top: 40px; }
+.card { border: 1px solid #ddd; border-radius: 6px; padding: 16px; flex: 1; }
+.card h3 { margin: 0 0 8px; }
+.card p { margin: 0 0 12px; font-size: 14px; }
+.card a { color: #0066cc; text-decoration: none; font-size: 14px; }
+a.btn { display: inline-block; margin-top: 16px; margin-right: 8px; padding: 8px 16px; background: #333; color: #fff; text-decoration: none; border-radius: 4px; }
+a.btn-ghost { background: none; border: 1px solid #333; color: #333; }
